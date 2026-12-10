@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta name="generator" content="Hugo 0.154.5">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simmeliana</title>
+    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="fonts1.css">
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav-bar-parent">
+        <div class="nav-bar-child">
+          <p><b>Simmeliana</b></p>
+        </div>
+        <div class="nav-bar-child">
+          <ul class="menu">
+            
+            <li><a href="/">Home</a></li>
+            
+            <li><a href="/publications/">Essays</a></li>
+            
+            <li><a href="/preprints/">Reviews</a></li>
+            
+          </ul>
+        </div>
+        <div class="nav-bar-child">
+          <p id="email"><strong>Bluesky</strong></p>
+        </div>
+      </div>
+    <hr/>
+    </nav>
+
+
+<div class="article-meta">
+  <h2>
+    <span class="title">Simmeliana</span>
+  </h2>
+</div>
+
+<main>
+<p>Hello! I am an independent researcher interested in political economy, economics, sociology, philosophy, ecology, mathematics, and computing/software. My primary normative commitments are to socialism and environmentalism.
+</p>
+
+<h2 id="recent-news">Recent Posts</h2>
+<ul>
+<li>Socialism as the Extension of Social Choice to the Economy</li>
+<li>Lange-Lerner Model</li>
+<li>Film Review: Antiviral</li>
+<li>Other</li>
+<li>Other</li>
+</ul>
+
+</main>
+
+  <footer>
+  
+  </footer>
+  </body>
+</html>
