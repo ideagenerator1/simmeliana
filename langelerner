@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta name="generator" content="Hugo 0.154.5">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simmeliana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav-bar-parent">
+        <div class="nav-bar-child">
+          <p><b>Simmeliana</b></p>
+        </div>
+        <div class="nav-bar-child">
+          <ul class="menu">
+            
+            <li><a href="index.html">Home</a></li>
+            
+            <li><a href="/articles/">Articles</a></li>
+            
+            <li><a href="/reviews/">Blogposts</a></li>
+            
+            <li><a href="/recommendations/">Recommendations</a></li>
+            
+          </ul>
+        </div>
+        <div class="nav-bar-child">
+          <ul class="menu">
+            <li><strong><a href="https://bsky.app/profile/simmeliangeometry.bsky.social">Bluesky</a></strong></li>
+		        <li><strong><a href="https://x.com/beverlymantle1">X/Twitter</a></strong></li>
+		        <li><strong><a href="https://pikulexpedition.substack.com/">Substack</a></strong></li>
+		        </ul>
+        </div>
+      </div>
+    <hr/>
+    </nav>
+
+
+<div class="article-meta">
+  <h2>
+    <span class="title">The Lange-Lerner Model</span>
+  </h2>
+</div>
+
+<main>
+<h2 id="basic-information">Introduction</h2>
+
+<p>During the well-known ‘socialist calculation debates’, Oskar Lange, Abba Lerner, and Fred M. Taylor formulated the Lange-Lerner model (LLM), a model of a planned public ownership economy that ‘simulates’ a competitive market’s general equilibrium, i.e. static price-formation, allocation, and clearing. They demonstrated that, in theory, administrative pricing by a central planner could achieve an equilibrium in which marginal social benefit equals marginal social cost for every good, thus attaining Pareto efficiency. There are two versions of the model: (i) the original Walrasian ‘trial-and-error’ method, and (ii) the more sophisticated global optimization method, which simultaneously solves for quantities, output prices, and production input prices (‘shadow prices’).</p>
+
+<p>The first technique was presented with the publication of Lange’s brilliant On the Economic Theory of Socialism in 1938; more sophisticated optimization techniques were developed over the next three decades, with an increased focus on the incorporation of computer programs into planning instead of relying on empirical trial-and-error procedures to solve systems of simultaneous equations. In practice, any implementation of LLM would feature a mixture of the two methods. The global optimization method requires that the central planner have nearly complete information about production across the entire economy, whereas the trial-and-error method is looser and more ad hoc, requiring only that firms have knowledge of their own production functions. Global optimization is suited to larger, more rationalized firms, whereas trial-and-error is better suited to smaller firms.</p>
+
+<p>Although the Lange-Lerner model has not yet been implemented anywhere, some scholars contend that Hungary’s relatively successful ‘New Economic Mechanism’ (NEM) — sometimes called ‘Goulash Communism’, implemented beginning in the late 1960s — approximated something similar but by no means identical to the LLM as a replacement for top-down, quota-based planning (Dabrowski, 2026). In particular, the NEM placed an emphasis on allowing firms to make relatively autonomous investment and production decisions based on profits (in effect making them individual capitals), which is not an element of the LLM.</p>
+
+<p>After elaborating on the technical aspects and practicality of the model, I will address the rather nuanced issue of the extent to which a Lange-Lerner scheme qualifies as socialism in light of my last essay, “Socialism as the Extension of Social Choice to the Economy", which discusses the exercise of substantive social choice with respect to economic activity and its exclusion by capitalist production relations: the product of labor taking up the general form of commodity (the general value-form) and the decision of production by the expansion of value (in terms of abstract labor) in monetary form. Regardless of the answer to this question, I believe that something like the LLM would be vastly preferable to any of the grotesque forms of capitalism witnessed throughout the world today, even if it entails reduced narrow-sense ‘efficiency’ as a result of phenomena such as soft budget constraints. The LLM would enable a significant degree of indirect social control over production and effect qualitatively different outcomes relative to existing modes of capitalist production even if it retains the commodity form of social relations, essentially remaining a ‘socialistic’ public ownership model of the capitalist mode of production that is more capable of subordinating ‘the market’ to social ends than private ownership capitalism is. Lange-Lerner could be a transitional phase to socialism, ‘still stamped with the birthmarks of the old society from whose womb it emerges.'</p>
+
+<h2 id="basic-information">Institutional Setup</h2>
+
+<p>The basic institutional arrangement is relatively simple. Firms/producers and non-labor factors of production (production inputs such as fixed capital goods and intermediate inputs) are publicly owned, while households (consumers of goods and suppliers of labor) remain independent. Households freely sell their labor to firms and spend their incomes in consumer markets. In other words, there is no ordinary market in production inputs, while consumer good and labor markets are retained. ‘Shadow prices’ in terms of a synthetic unit of account are used in production as given parameters, whereas ordinary monetary prices are used in consumer markets. A high-level central planning board (CPB) in conjunction with subsidiary sectoral boards control static production input allocation and dynamic investment decisions. Ideally, firms would retain a significant degree of democratic workers’ management over working hours and conditions, qualitative operational procedures, etc. However, workers would still be separated from direct control over the means of production.</p>
+
+<p>Unlike in traditional capitalist markets, in which capital flows out of ‘unprofitable’ industries and into ‘profitable’ industries based on the automatic commensuration of alternatives via a common unit of measurement such that ostensibly ‘rational’ and ‘efficient’ cost-benefit decisions can be made regarding production, the central planning board’s investments need not be decided by relative profitability, one-dimensional cost-benefit analyses, or aggregated productivity growth. Rather, decisions regarding investment, the allocation of social labor, and what use-values are produced can and ought to be made on the basis of plural, incommensurable evaluative criteria responsive to people’s concrete preferences regarding their own individual consumption and the structure of the economy as a whole (including public goods such as environmental goods). As per Otto Neurath, “neither do we compare the artistic achievements of architecture so as to say: this hall is more functional than that one, but less beautiful; let us add up advantages and disadvantages. In comparing two works of art, we look at one as a whole and the other as a whole” (Neurath, 2004).</p>
+
+<p>Additionally, the investment component of the CPB should be composed of multiple relatively independent decision-making bodies so as to facilitate dynamic, qualitative improvements such as technical innovation and preference-discovery. An investment function that is too centralized and uniform in its thinking cannot effectively search the space of alternative technical production possibilities. All of this would require a significant degree of communication, coordination, and feedback between the planning board, firms, and the general population. In other words, society would have to optimize on a cooperative ‘Kantian’ basis rather than on a non-cooperative ‘Nash’ basis, with full transparency in every decision.</p>
+
+<p style="margin-left: 20px;">"An important limitation of the market is that it treats the accounting problem only in static terms, i.e. as an equilibrium problem. It does not provide a sufficient foundation for the solution of growth and develop­ment problems. In particular, it does not provide an adequate basis for long-term economic planning. For planning economic development long-term investments have to be taken out of the market mechanism and based on judgment of developmental economic policy. This is because present prices reflect present data, whereas investment changes data by creating new incomes, new technical conditions of production and frequently also by creating new wants (the creation of a television industry creates the demand for television sets, not the other way round). In other words, investment changes the conditions of supply and demand which determine equilibrium prices. This holds for capitalism as well as for socialism" (Lange, 1967).</p>
+
+<p>The extent of the planning is subject to debate. It probably isn’t reasonable to extend public ownership to every firm. Some small non-profit firms and agricultural concerns serving primarily local markets would remain under cooperative or municipal ownership, in which case they would be part of smaller scale local planning processes and fixed customs rather than the central planning process. These smaller enterprises would be purchasers of public production outputs, and they would pay out incomes rather than compete for profits and market share. In this way, the central planning board exercises control over the ‘commanding heights’ of the economy — capital-intensive firms operating at the technical frontier.</p>
+
+<h2 id="basic-information">Trial-and-Error Method</h2>
+
+<p>In the ‘trial-and-error’ (Walrasian <i>tâtonnement</i>) method, the planning board establishes arbitrary initial prices for consumer outputs and production inputs, and then raises or lowers prices in response to shortages or surpluses. Price adjustments take place until equilibrium between supply and demand is achieved, with the equilibrium prices reflecting relative scarcity. On the production side, firms have local knowledge of their physical production functions and the shadow prices of their inputs. In the process of price determination the CPB imposes two rules on firms to determine both the optimal combination of production inputs and the optimal output level: (i) with respect to the optimal combination of inputs, the first rule imposes the choice which minimizes the average cost, the combination being effected in such proportion as to equalize the marginal productivity of the amount of each input, and (ii) with respect to output, the second rule determines the output level by making marginal cost (the instantaneous rate of change of total cost with respect to output) equal to the price of the output.</p>
+
+<p>In this way, the prices of inputs and output are given, as in a competitive market. Firms behave as if they were minimizing costs and responding to prices, but profit-maximization is not the intentional aim of production. Whatever accounting profits that firms might accrue — since it is possible for some firms that unit price will be greater than average total cost at their output level — are evenly redistributed back to the general population in the form of a social dividend.</p>
+
+<p>One theoretical problem with this is that it is likely that many firms, particularly in the long-run when all inputs can be varied simultaneously, will have constant returns to scale and thus constant marginal costs. In this case, price is equal to both marginal cost and average cost at any level of demanded output, and thus the level of output that any given price-taking firm should target is not uniquely determined. Therefore, other methods would sometimes have to be used in order to determine the level of output for certain firms. However, this shouldn’t be too difficult to resolve in practice; the demanded output could just be split between firms depending on capacity constraints and other factors.</p>
+
+<h2 id="basic-information">Global Optimization Method</h2>
+
+<p>In the global optimization method, the central planning board has global knowledge of all firm production functions and techniques, thus allowing it to solve a global optimization problem in which production input shadow prices and optimal output quantities and prices are solved for simultaneously. The shadow prices represent the marginal value, or opportunity cost, of production inputs. In a competitive capital market, information about alternative uses is generated by decentralized bids, profit-loss calculations, etc. Under the LLM, information about the set of alternative uses of capital is generated by other means. The dynamic information regarding relative scarcity that prices entail in competitive markets is generated through the optimization process and can be addressed subsequently by coordination bodies or the producers themselves by substituting inputs between production cycles, which will in turn alter the opportunity costs of inputs.</p>
+
+<p>The basic setup is as follows (of course, the formulation would be significantly more complicated in practice).</p>
+
+<p>First, the central planning board constructs an objective function to maximize. This would be constructed by planners to represent something like aggregate output or social utility/welfare, and it would take a vector of useful outputs as its argument. The planning board maximizes this objective function, U: R<sup>n</sup> → R, subject to resource or input constraints on all of the production functions in the economy:</p>
+
+<p>maximize U(<b>x</b>)</p>
+
+<p>subject to A<b>x</b> ≤ <b>b</b> (or <b>b</b> - A<b>x</b> ≥ 0)</p>
+
+<p>where <b>x</b> is the n-vector of useful outputs, U(<b>x</b>) is the objective function, A is the n x n Leontief input-output matrix constructed from all the production functions in the economy, and <b>b</b> is the given vector of available quantity of resources that can be used in production.</p>
+
+<p>This problem can be solved with an elementary Lagrangian multiplier technique. The Lagrangian is L(<b>x</b>, <b>λ</b>) = U(<b>x</b>) + <b>λ</b>*(<b>b</b> - A<b>x</b>). The row vector <b>λ*</b> represents the synthetic shadow prices λ1, λ2, …, λn for the resource constraints.</p>
+
+<p>To solve this, the gradients of L(<b>x</b>, <b>λ</b>) with respect to <b>x</b> and <b>λ</b> are set equal to 0:</p>
+
+<p><b>∇x</b>,<b>λ</b> L(<b>x</b>, <b>λ</b>) = 0</p>
+
+<p>which is equivalent to setting <b>∇x</b> U(<b>x</b>) = <b>-λ</b>* <b>∇x</b> (<b>b</b> - A<b>x</b>) and <b>b</b> - A<b>x</b> = 0, since the partial derivative of L(<b>x</b>, <b>λ</b>) with respect to <b>λ</b> is just <b>b</b> - A<b>x</b>.</p>
+
+<p>This procedure, <b>λ*</b> = <b>λ</b>(U,A,<b>x*</b>,<b>b</b>), solves for a vector of multipliers <b>λ*</b> = (λ1, λ2, …, λn) representing the shadow prices for production inputs and a vector of final output quantities <b>x*</b> = (x1, x2, …, xn).</p>
+
+<p>Suppose U* represents the maximum attainable utility/output and there is a given constraint B for the nth good. Each λn represents ∂U*/∂B, the rate of change of output or social welfare with respect to quantity of production input B, which gives the marginal social value of production inputs without them having to be exchanged. In the consumer markets, relative prices are proportional to the relative marginal utilities of outputs (marginal rate of substitution) and to the relative marginal physical input requirements: MRSx1x2 = (∂U/∂x1)/(∂U/∂x2) = (∂B/∂x1)/(∂B/∂x2) = Px1/Px2. Multiplying the vector of marginal physical input quantities <b>a*</b> required for a particular good by the shadow price vector yields the scalar marginal cost for a single good: marginal cost = <b>λ</b>*<b>a*</b>.</p>
+
+<p>As in the trial-and-error local optimization method, firms must (i) choose input combinations where the technical rate of substitution between every pair of resources exactly equals the ratio of their shadow prices (or shadow opportunity costs), and (ii) expand output to the point where the shadow price of the finished item equals the sum of the shadow prices of the inputs required to produce the final unit. This achieves allocative efficiency, since, at this output level, the marginal social benefit of output equals the marginal (opportunity) cost of the inputs.</p>
+
+<h2 id="basic-information">LLM and Socialism</h2>
+
+<p>This formulation runs into to the question of whether or not the LLM constitutes a form of socialism. Although it is most definitely not Marxian socialism, it can plausibly be considered a ‘hybrid’ mode of production that sits somewhere between standard institutional frameworks of capitalism and Marxian socialism.</p>
+
+<p>It should be noted at the outset that the capitalist mode of production is defined by the social relations of production — that is, by the commodity and capital as uniquely indirect, ‘socially objective’ forms of social mediation constituted by labor — not by juridical property relations and markets, i.e. the mode of distribution. Private ownership of the means of production is neither a necessary nor sufficient condition for capitalism. Means of production were privately owned prior to capitalism and generalized commodity production, and public ownership of the means of production in conjunction with planning is strictly consistent with capital accumulation since it leaves open the possibility of the expansion of value in production using wage labor. The latter scenario would indicate a central entity that plans the expansion of a universal social capital, with labor remaining abstract, commodity-producing labor that is commensurable in terms of a common unit of measurement and whose function is to serve as a ‘socially objective’ means of acquiring the products of others. There is no getting around the fact that simple commodity is the point of departure for capital.</p>
+
+<p>Ignoring the relations of production leads to the treatment of capitalism as a set of extrinsic factors impinging on production: private ownership and exogenous conditions of the valorization of capital within a market economy. Relatedly, this view leads to social domination in capitalism being understood essentially as class domination, which remains external to the process of production. However, capitalism is a general condition prior to class, based on the commensuration of use-values and concrete labors (human activity) and the valorization of the commensurated quantity in production and circulation. This is what sets the functions of labor and capital as relations to the means of production, with the commodity labor-power being economized in production and the mass of direct labor-time being the determinant factor in the production of social wealth. That is, Marx’s category of value is an intersubjective index of social output (not of physical output or wealth) which is renormalized at each level of physical output, thus causing labor-time to assert itself as ‘socially necessary’, i.e. as an ‘objective’, temporal norm that compels producers to match globally average productivity levels.</p>
+
+<p>General equilibrium, which LLM purports to simulate, is an economic model which takes capitalist relations of production — commodity production with wage labor, and thus capital accumulation — as given. Its starting point is one in which ‘the market’ as an autonomous force independent of people’s wills and labor as a social mediation preempt the function of deciding production on the part of manifest social relations. As Abba Lerner correctly remarked, “an economic transaction is a solved political problem.” First, general equilibrium models, including the LLM, explicitly stipulate not only commodity production but also wage labor: households sell labor as an endowment to collectively owned firms in order to fund consumption. How freely the prices and quantities of labor are determined in the LLM is unclear. If labor is treated as a production input, then the central planner’s optimization technique will dictate prices and quantities of labor. Again, this separates producers from the means of production and seems to go against socialism’s normative commitment to freedom.</p>
+
+<p>Secondly, costs, benefits, and prices are in terms of a common unit or standard of value. The LLM’s focus on scalar-valued objective functions targeting uniform ‘output’ or ‘welfare’ growth abstracts from the qualitative specificity of productive and consumptive activities, precluding true decisions in kind. Although this could theoretically be ameliorated by using multi-valued objective functions that take multiple ‘ends-in-themselves’ into account and by incorporating qualitative decision-making and participatory functions into the decisions of the central planning board, it remains a fundamental problem which I believe renders the LLM inconsistent with socialism, conceived of as the complete extension of social choice and decisions in kind to all economic activity, thus enabling a free association of social individuals that creates its norms and values in complete independence.</p>
+
+<p>Despite this, I still maintain that an economy structured on the basis of the Lange-Lerner model would be preferable to existing forms of capitalism, including social democracy. Private ownership capitalism takes a very imperfect account of the alternatives sacrificed and realized in production. A public ownership economy would (i) more effectively incorporate various alternatives into its economic accounting and decision-making and thus avoid much of the social waste connected with private enterprise, including negative externalities and external economies/diseconomies of scale with which social benefits and costs are associated, (ii) not be subject to the fluctuations of the business cycle, as it has a single public investment function, and (iii) be capable of providing substantially more equitable outcomes through the socialization of accounting profits and potentially through substantially more democratic management of firms.</p>
+
+<h2 id="basic-information">References</h2>
+
+Dabrowski, M. (2026). The undelivered promise of market socialism: Why the attempts at market-oriented reforms of the communist economy were doomed to fail? <i>Russian Journal of Economics, 12</i>(1): 6-27. https://rujec.org/article/175160/list/9/.
+
+Lange, O., and Taylor, F. (1938). <i>On the Economic Theory of Socialism</i>. University of Minnesota Press. https://ia801408.us.archive.org/33/items/in.ernet.dli.2015.263328/2015.263328.On-The.pdf.
+
+Lange, O. (1967). The Computer and the Market. <i>Socialism, capitalism & economic growth, 158-161. Essays presented to Maurice Dobb</i>. Cambridge University Press.
+
+Neurath, O. (2004). Remarks on the Productivity of Money. In T. E. Uebel & R. S. Cohen (Eds.), <i>Economic writings: Selections 1904–1945</i>. Kluwer Academic Publishers. (Original work published 1909). https://www.academia.edu/120036312/Otto_Neurath_Economic_Writings_Selections_1904_1945.
+
