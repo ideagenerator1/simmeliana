@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<meta name="generator" content="Hugo 0.154.5">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Simmeliana</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="fonts.css">
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav-bar-parent">
+        <div class="nav-bar-child">
+          <p><b>Simmeliana</b></p>
+        </div>
+        <div class="nav-bar-child">
+          <ul class="menu">
+            
+            <li><a href="index.html">Home</a></li>
+            
+            <li><a href="/articles/">Articles</a></li>
+            
+            <li><a href="readinglist.html">Reading List</a></li>
+            
+          </ul>
+        </div>
+        <div class="nav-bar-child">
+          <ul class="menu">
+            <li><strong><a href="https://bsky.app/profile/simmeliangeometry.bsky.social">Bluesky</a></strong></li>
+		        <li><strong><a href="https://x.com/beverlymantle1">X/Twitter</a></strong></li>
+		        <li><strong><a href="https://pikulexpedition.substack.com/">Substack</a></strong></li>
+		        </ul>
+        </div>
+      </div>
+    <hr/>
+    </nav>
+
+
+<div class="article-meta">
+  <h2>
+    <span class="title">Reading List</span>
+  </h2>
+</div>
+
+<main>
+<h3>Social Science</h3>
+<ul>
+<li>Aaron Benanav - "Choice under Value Pluralism" (2026), "Beyond Capitalism" (2025)</li>
+<li>Abba Lerner - <i>The Economics of Control: Principles of Welfare Economics</i> (1944)</li>
+<li>Alfred Schmidt - <i>The Concept of Nature in Marx</i> (1971)</li>
+<li>Amartya Sen - <i>Rationality and Freedom</i> (2002), <i>Choice, Welfare, and Measurement</i> (1997), <i>Collective Choice and Social Welfare</i> (1970)
+<li>Edward Fullbrook - "An Intersubjective Theory of Value" (2002)</li>
+<li>Elinor Ostrom - <i>Governing the Commons: The Evolution of Institutions for Collective Action</i> (1990)</li>
+<li>Erik Olin Wright - <i>Reconstructing Marxism</i> (1992), <i>Envisioning Real Utopias</i> (2010), <i>Alternatives to Capitalism: Proposals for a Democratic Economy</i> (2014) (with Robin Hahnel)</li>
+<li>Ferdinand Tönnies - <i>Community and Society</i> (1887)</li>
+<li>Georg Simmel - <i>The Philosophy of Money</i> (1900), "How Is Society Possible?" (1910), "The Conflict in Modern Culture" (1918), "The Metropolis and Mental Life" (1903)</li>
+<li>Herman Daly - <i>Beyond Growth: The Economics of Sustainable Development</i> (1996), <i>Ecological Economics: Principles and Applications</i> (2003), "The Economics of the Steady State" (1974)</li>
+<li>J.M. Keynes - <i>A Treatise on Money</i> (1930), <i>Essays in Persuasion</i> (1931), "Economic Possibilities of Our Grandchildren" (1930)</li>
+<li>John O'Neil - <i>The Market: Ethics, Knowledge, and Politics</i> (1998)</li>
+<li>J.W. Mason and Arjun Jayadev - <i>Against Money</i> (2026)</li>
+<li>Karl Polanyi - <i>The Great Transformation: The Political and Economic Origins of Our Time</i> (1944)</li>
+<li>Max Weber - <i>Economy and Society: An Outline of Interpretive Sociology</i> (1968)</li>
+<li>Moishe Postone - <i>Time, Labor, and Social Domination: A Reinterpretation of Marx's Critical Theory</i> (1993)</li>
+<li>Oskar Lange - "On the Economic Theory of Socialism" (1938)</li>
+<li>Otto Neurath - "Economic Writings: Selections 1904-1915" (2004), "Philosophical Papers 1913-1946" (1983)</li>
+<li>Patrick Murray - <i>The Mismeasure of Wealth: Essays on Marx and Social Form</i> (2016), "Marx's Theory of Scientific Knowledge" (1988)</li>
+<li>Simon Clarke - <i>Marx, Marginalism, and Modern Sociology</i> (1982)</li>
+<li>Tim Platenkamp - <i>The Constitution of Socialism: A World without Capital</i> (2025)</li>
+<li>Ulrich Krause - <i>Money and Abstract Labour</i> (2020)</li>
+</ul>
+
+<h3>Philosophy</h3>
+<ul>
+<li>Dale Jacquette - <i>Alexius Meinong, The Shepherd of Non-Being</i> (2015)</li>
+<li>Gilles Deleuze - <i>The Logic of Sense</i> (1969)</li>
+<li>G.E. Moore - <i>Principia Ethica</i> (1903), <i>Ethics</i> (1912)</li>
+<li>Maurice Merleau-Ponty - <i>Phenomenology of Perception</li> (1945)</li>
+<li>Michael Dummett - <i>Truth and Other Enigmas</i> (1978), <i>The Logical Basis of Metaphysics</i> (1991), <i>Elements of Intuitionism</i> (1977)</li>
+<li>Richard Routley - <i>Exploring Meinong's Jungle and Beyond</i> (2018)</li>
+<li>Robert Brandom - <i>Making It Explicit: Reasoning, Representing, and Discursive Commitment</i> (1994), <i>A Spirit of Trust: A Reading of Hegel's Phenomenology</i> (2019)</li>
+<li>Wilfrid Sellars - "Empiricism and the Philosophy of Mind" (1956), <i>Science, Perception, and Reality</i> (1963)</li>
+</ul>
+
+</main>
+<footer>
+</footer>
+</body>
+</html>
